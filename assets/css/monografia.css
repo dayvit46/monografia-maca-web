@@ -1,0 +1,26 @@
+
+.mono p{text-align:justify}.sec-h{margin:2rem 0 1rem;color:var(--heading-color);border-left:4px solid var(--accent-color);padding-left:.75rem;font-size:1.5rem}
+.fig-box{background:var(--surface-color);border:1px solid #e3e8e5;border-radius:6px;padding:1.2rem;margin:1.8rem 0;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.fig-title{margin-bottom:.8rem;color:var(--heading-color)}.fig-note{font-size:.85rem;color:#5b6770;margin-top:.8rem}
+.def-box{background:#eef6f0;border-left:4px solid var(--accent-color);padding:.9rem 1.1rem;margin:1.2rem 0;border-radius:4px;font-size:.95rem}
+.tbl th{background:var(--accent-color);color:#fff;font-weight:600;font-size:.9rem}.tbl td{font-size:.9rem}
+.flow-box{position:relative;background:#eef6f0;border-radius:6px;padding:1rem;text-align:center}.flow-box strong{display:block;color:var(--heading-color)}.flow-box small{display:block;margin-top:.3rem;color:#5b6770}
+.flow-n{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--accent-color);color:#fff;align-items:center;justify-content:center;margin-bottom:.5rem;font-size:.85rem}
+.foda{border-radius:6px;padding:1rem;height:100%;border-top:4px solid}.foda h5{margin-bottom:.5rem}.foda ul{padding-left:1.1rem;margin:0;font-size:.9rem}
+.foda-success{background:#eaf6ee;border-color:#198754}.foda-danger{background:#fbeeee;border-color:#dc3545}.foda-primary{background:#eaf1fb;border-color:#0d6efd}.foda-warning{background:#fff7e6;border-color:#ffc107}
+.stat-box{padding:1.5rem 1rem;border-radius:6px;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.07);height:100%}.stat-n{font-family:var(--heading-font);font-size:2.2rem;color:var(--accent-color)}
+.cap-card{background:#fff;border-radius:6px;padding:1.6rem;box-shadow:0 2px 12px rgba(0,0,0,.07);color:var(--default-color);transition:.3s;border-bottom:3px solid transparent}.cap-card:hover{transform:translateY(-4px);border-color:var(--accent-color)}
+.cap-card i{font-size:2rem;color:var(--accent-color)}.refs{padding-left:1.2rem}.refs li{margin-bottom:.6rem;word-break:break-word;font-size:.92rem}
+.mono-ol li{margin-bottom:.4rem}
+
+.math{text-align:center;margin:1rem 0;font-size:1.1rem;overflow-x:auto;font-family:"Times New Roman",serif}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .25rem}.fr span:first-child{border-bottom:1px solid currentColor;padding:0 .3rem}.fr span:last-child{padding:0 .3rem}
+
+/* Evidencias */
+.evid-item{position:relative;display:block;overflow:hidden;border-radius:6px;box-shadow:0 2px 12px rgba(0,0,0,.1);aspect-ratio:4/3;background:#eef6f0}
+.evid-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.evid-item:hover img{transform:scale(1.06)}
+.evid-cap{position:absolute;left:0;right:0;bottom:0;padding:.6rem .9rem;color:#fff;font-size:.95rem;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+/* Monografía PDF */
+.pdf-box{border:1px solid #e3e8e5;border-radius:6px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.08);background:#fff}
+.pdf-frame{display:block;width:100%;height:85vh;min-height:520px;border:0}
